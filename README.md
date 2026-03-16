@@ -1,10 +1,13 @@
 ## Hi there 👋
 
+<p> My name is <strong>Taweesak Nakthap</strong>.</br>
+I'm studying IT at Kasetsart University Kamphaeng Saen Campus.
+</p>
 <!--
 **Taweesak02/Taweesak02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
-<h1>My name is Taweesak Nakthap</h1>
+
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
