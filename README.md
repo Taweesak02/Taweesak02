@@ -1,10 +1,17 @@
-## Hi there 👋
+# Hi there 👋
+
 
 ## About Me
 
 <p> My name is <strong>Taweesak Nakthap</strong>.</br>
-I'm studying IT at Kasetsart University Kamphaeng Saen Campus.
+
+📖 I’m currently studying ...<br>
+ - IT at Kasetsart University Kamphaeng Saen Campus.<br>
+
 </p>
+
+---
+
 <!--
 **Taweesak02/Taweesak02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
