@@ -5,12 +5,14 @@
 
 <p> My name is <strong>Taweesak Nakthap</strong>.</br>
 
-📖 I’m currently studying ...<br>
- - IT at Kasetsart University Kamphaeng Saen Campus.<br>
-
+🌐 This is my [Portfolio Website](https://taweesak02.github.io/portfolio_project_learning/)
 </p>
 
 ---
+## Contact
+ <p>
+    📧 Email: kkopai606@gmail.com<br>
+</p> 
 
 <!--
 **Taweesak02/Taweesak02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
