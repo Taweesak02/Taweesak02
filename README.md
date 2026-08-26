@@ -10,9 +10,11 @@
 
 ---
 ## Contact
- <p>
-    📧 Email: kkopai606@gmail.com<br>
-</p> 
+📧 Email
+- taweesak.nakthap@gmail.com
+- taweesak.n@ku.th
+- kkopai606@gmail.com
+
 
 <!--
 **Taweesak02/Taweesak02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
